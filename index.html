@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Daddy Barbershop · Барбершоп</title>
+<meta name="description" content="Мужские и детские стрижки, борода, тонировка седины. Генерал-лейтенанта Озерова, 1.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Барбершоп в Калининграде, куда возвращаются">
+<meta property="og:description" content="Мужские и детские стрижки, борода, тонировка седины. Генерал-лейтенанта Озерова, 1.">
+<meta property="og:image" content="assets/hero.webp">
+<link rel="preload" as="image" href="assets/hero.webp" fetchpriority="high">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect x=%276%27 y=%276%27 width=%2720%27 height=%2720%27 rx=%275%27 fill=%27%232b2a31%27/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<style>
+:root { --c-canvas: #f4efe6; --c-surface: #fbf8f2; --c-ink: #23222a; --c-ink-soft: #625d66; --c-accent: #2b2a31; --c-accent-ink: #f6f1e8; --c-accent-deep: #2b2a31; --f-display: "Unbounded", "Arial Black", system-ui, sans-serif; --f-text: "Golos Text", "Segoe UI", system-ui, sans-serif; --h1k: 0.8; }
+</style>
+<link rel="stylesheet" href="style-prod.css">
+<style data-fz152>
+  .consent-note { margin: 12px 0 0; font-size: 1rem; line-height: 1.45; color: var(--c-ink-soft); }
+  .consent-note a, .s-foot a { color: var(--c-ink); text-underline-offset: .2em; }
+  .consent-note a { display: inline-block; padding: .6em 0; margin: -.6em 0; font-weight: 500; }
+  .s-foot a { display: inline-flex; align-items: center; min-height: 44px; }
+  .cookie { position: fixed; z-index: 60; left: max(12px, env(safe-area-inset-left, 0px)); right: max(12px, env(safe-area-inset-right, 0px));
+    bottom: calc(12px + env(safe-area-inset-bottom, 0px)); max-width: 40rem; margin-inline: auto 0;
+    display: flex; align-items: center; gap: 16px; padding: 14px 18px;
+    background: var(--c-surface); border: 1px solid var(--hair); border-radius: 14px; box-shadow: 0 12px 32px rgb(0 0 0 / .35);
+    font-size: 1rem; line-height: 1.45; color: var(--c-ink-soft); }
+  .cookie[hidden] { display: none; }
+  .cookie p { margin: 0; }
+  .cookie a { color: var(--c-ink); text-underline-offset: .2em; display: inline-block; padding: .6em 0; margin: -.6em 0; }
+  .cookie button { flex: none; min-height: 44px; padding: 0 1.4em; border: 0; border-radius: 999px; cursor: pointer; font: inherit; font-weight: 600;
+    background: var(--c-accent); color: var(--c-accent-ink); }
+  /* телефон и планшет: фото работы видно целиком над заголовком, а не тусклым фоном под текстом */
+  @media (max-width: 960px) {
+    .s-hero__bg { display: none; }
+    .s-hero__text { display: flex; flex-direction: column; }
+    .s-hero__photo { display: block; order: -1; margin: 0 0 22px; }
+    .s-hero__photo img { aspect-ratio: 4 / 3; object-position: 50% 40%; }
+  }
+  /* телефон боком: низкий экран, фото полосой, чтобы заголовок был виден сразу */
+  @media (orientation: landscape) and (max-height: 520px) { .s-hero__photo img { aspect-ratio: auto; height: 30svh; } }
+  /* читаемость (CLAUDE.md): текст не меньше 16 px, верхние метки не меньше 14 px, нажимаемое не меньше 44 px */
+  .s-chip, .s-btn, .s-dock .s-btn { min-height: 44px; }
+  .s-reviews__all, .s-contacts dd a, .s-foot a { display: inline-flex; align-items: center; min-height: 44px; }
+  @media (max-width: 960px) {
+    .s-chip span, .s-chip b, .s-bubble p, .s-steps__item p, .s-incl li, .s-promises p, .s-note, .s-rating, .s-reviews__who, .s-reviews__count,
+    .s-reviews__all, .s-board__name em, .s-board__price small, .s-photos figcaption, .s-contacts dt, .s-foot, .s-foot p, .s-foot a,
+    .consent-note, .consent-note a, .s-faq p, .s-btn, .s-dock .s-btn { font-size: 1rem; }
+    .s-board__price small { display: block; }
+    .s-eyebrow, .s-widget legend, .s-board__title, .s-bubble__label, .s-steps__n, .s-bar__brand { font-size: .875rem; }
+    .s-bar .s-btn--sm { font-size: .875rem; min-height: 44px; padding: 0 .9em; }
+  }
+  /* и на компьютере тоже: текст не меньше 16 px, метки не меньше 14 px, нажимаемое не меньше 44 px */
+  .s-rating, .s-chip span, .s-chip b, .s-bubble p, .s-btn, .s-send__note, .s-board__name em, .s-board__price small, .s-note, .s-steps__item p, .s-photos figcaption, figure figcaption,
+  .s-reviews__count, .s-reviews__all, .s-reviews__who, .s-foot, .s-foot p, .s-foot a, .s-bar__tel, .consent-note, .consent-note a, .s-reviews li p, .s-promises p { font-size: max(1rem, 1em); }
+  .s-eyebrow, .s-widget legend, .s-bubble__label, .s-board__title, .s-steps__n, .s-contacts dt, .s-bar .s-btn--sm { font-size: max(.875rem, 1em); }
+  .s-bar__tel { display: inline-flex; align-items: center; min-height: 44px; }
+  @media (max-width: 640px) { .s-bar__tel { display: none; } }
+  .consent-note a, .cookie a { padding: .75em 0; margin: -.75em 0; }
+  /* заголовки без переносов по слогам («согласо-ванной»): слово целиком уходит на новую строку */
+  h1, h2, h3 { -webkit-hyphens: manual !important; hyphens: manual !important; text-wrap: balance; }
+  @media (max-width: 640px) {
+    .cookie { gap: 12px; padding: 10px 12px 10px 14px; margin-inline: 0; bottom: calc(80px + env(safe-area-inset-bottom, 0px)); }
+  }
+</style>
+<meta name="robots" content="noindex">
+</head>
+<body class="s-prod" id="top" data-wa="79506718126" data-tg="d4ddy_barbershop" data-max="">
+<header class="s-bar" data-s-bar>
+  <a class="s-bar__brand" href="#top"><i aria-hidden="true"></i>Daddy Barbershop</a>
+  <div class="s-bar__right">
+    <a class="s-bar__tel" href="tel:+74012401035">+7 (4012) 40-10-35</a>
+    <a class="s-btn s-btn--sm" href="#widget">Записаться</a>
+  </div>
+</header>
+<main>
+  <section class="s-hero">
+    <div class="s-hero__text">
+      <p class="s-eyebrow">Daddy · стрижка и борода с 2016</p>
+      <h1>Барбершоп в Калининграде, куда возвращаются</h1>
+      <p class="s-lead">Мужские и детские стрижки, борода, тонировка седины. Генерал-лейтенанта Озерова, 1.</p>
+      <ul class="s-ticks"><li>5,0 на Яндекс.Картах, 204 оценки</li><li>Ежедневно 10:00–20:00</li><li>Кофе и чай, пока ждёте</li></ul>
+      <p class="s-rating"><b>5,0</b> на Яндекс.Картах · 91 отзыв</p>
+      <figure class="s-hero__photo"><img class="" src="assets/hero.webp" alt="Зал барбершопа Daddy: кресла, зеркала, шахматный пол и стена с портретами" loading="lazy" decoding="async" style="object-position:50% 68%"></figure>
+    </div>
+    <div class="s-hero__widget" id="widget"><form class="s-widget" data-s-booking data-days="7" data-closed="" data-slots="10:00,12:00,14:00,16:00,18:00,19:00" data-message="Здравствуйте! Хочу записаться в Daddy: {услуга}, {день} в {время}." onsubmit="return false">
+      <h2 class="s-widget__title">Запись в Daddy</h2>
+      <fieldset><legend>Услуга</legend>
+        <div class="s-chips s-chips--col"><label class="s-chip s-chip--row"><input type="radio" name="svc" value="0" data-name="Мужская стрижка" data-price="2200" data-from="" data-min="" checked><span>Мужская стрижка</span><b>2 200 ₽</b></label><label class="s-chip s-chip--row"><input type="radio" name="svc" value="1" data-name="Стрижка + борода" data-price="3000" data-from="" data-min=""><span>Стрижка + борода</span><b>3 000 ₽</b></label><label class="s-chip s-chip--row"><input type="radio" name="svc" value="2" data-name="Стрижка бороды" data-price="1600" data-from="" data-min=""><span>Стрижка бороды</span><b>1 600 ₽</b></label><label class="s-chip s-chip--row"><input type="radio" name="svc" value="3" data-name="Детская стрижка" data-price="1800" data-from="" data-min=""><span>Детская стрижка</span><b>1 800 ₽</b></label><label class="s-chip s-chip--row"><input type="radio" name="svc" value="4" data-name="Тонировка седины" data-price="1800" data-from="" data-min=""><span>Тонировка седины</span><b>1 800 ₽</b></label></div>
+      </fieldset>
+      <fieldset><legend>День</legend><div class="s-chips" data-s-days></div></fieldset>
+      <fieldset><legend>Время</legend><div class="s-chips" data-s-times></div></fieldset>
+      <div class="s-bubble" aria-live="polite"><span class="s-bubble__label">Ваше сообщение</span><p data-s-bubble></p></div>
+      <div class="s-send">
+        <a class="s-btn s-btn--wide" data-s-msg="whatsapp" href="#">Отправить в WhatsApp</a>
+        <a class="s-btn s-btn--ghost" data-s-msg="telegram" href="#">Telegram</a>
+      </div>
+      <p class="consent-note">Нажимая кнопку записи и отправляя сообщение, вы соглашаетесь с <a href="policy.html">политикой обработки данных</a>.</p>
+      <p class="s-send__note" data-s-copied hidden>Текст скопирован – вставьте его в чат.</p>
+      
+    </form></div>
+    <figure class="s-hero__bg" aria-hidden="true"><img class="" src="assets/hero.webp" alt="Зал барбершопа Daddy: кресла, зеркала, шахматный пол и стена с портретами" decoding="async" style="object-position:50% 68%" fetchpriority="high"></figure>
+  </section>
+
+  
+
+  <section class="s-section s-reveal" id="prices">
+    <header class="s-section__head"><h2>Прайс барбершопа</h2><p>Цены с карточки Daddy Barbershop на Яндекс.Картах.</p></header>
+    <div class="s-board"><div class="s-board__group">
+      <h3 class="s-board__title">Стрижки</h3>
+      <ul class="s-board__list">
+        <li class="s-board__row"><span class="s-board__name">Мужская стрижка</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">2 200 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Детская стрижка<em>до 12 лет</em></span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">1 800 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Комплекс: стрижка + борода</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">3 000 ₽</span></li>
+      </ul>
+    </div>
+<div class="s-board__group">
+      <h3 class="s-board__title">Борода и уход</h3>
+      <ul class="s-board__list">
+        <li class="s-board__row"><span class="s-board__name">Стрижка бороды</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">1 600 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Ваксинг<em>уши, нос, брови, окантовка бороды</em></span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">400 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Уход за кожей лица<em>скраб, пилинг, распаривание, увлажнение</em></span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">1 500 ₽</span></li>
+      </ul>
+    </div>
+<div class="s-board__group">
+      <h3 class="s-board__title">Цвет</h3>
+      <ul class="s-board__list">
+        <li class="s-board__row"><span class="s-board__name">Тонировка седины<em>голова и борода</em></span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">1 800 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Окрашивание</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">4 000 ₽</span></li>
+      </ul>
+    </div></div>
+    <p class="s-note">Цены взяты с карточки на Яндекс.Картах, обновлены 18 сентября.</p>
+  </section>
+
+  <section class="s-section s-reveal">
+    <header class="s-section__head"><h2>Как проходит визит</h2></header>
+    <ol class="s-steps">
+      <li class="s-steps__item"><span class="s-steps__n">01</span><h3>Пишете нам</h3><p>Выбираете услугу и удобное время, отправляете сообщение.</p></li>
+      <li class="s-steps__item"><span class="s-steps__n">02</span><h3>Подтверждаем</h3><p>Отвечаем, свободно ли это окно.</p></li>
+      <li class="s-steps__item"><span class="s-steps__n">03</span><h3>Кофе или чай</h3><p>Угостим, пока ждёте своей очереди.</p></li>
+      <li class="s-steps__item"><span class="s-steps__n">04</span><h3>Стрижка и борода</h3><p>Мастер обсудит, что вы хотите, и сделает.</p></li>
+    </ol>
+  </section>
+
+  <section class="s-photos s-reveal" aria-label="Фото"><figure><img class="" src="assets/vyveska.webp" alt="Вывеска Daddy Barber Shop у входа" loading="lazy" decoding="async"><figcaption>Вывеска у входа</figcaption></figure><figure><img class="" src="assets/chai.webp" alt="Чайник и чашка на столике в зоне ожидания" loading="lazy" decoding="async"><figcaption>Чай, пока ждёте</figcaption></figure><figure><img class="" src="assets/ozhidanie.webp" alt="Зона ожидания с креслами" loading="lazy" decoding="async"><figcaption>Зона ожидания</figcaption></figure></section>
+
+  <section class="s-section s-reveal">
+    <header class="s-section__head"><h2>За что хвалят в отзывах</h2></header>
+    <ul class="s-promises">
+      <li><h3>Мастера</h3><p>Клиенты ходят сюда годами и приводят сыновей.</p></li>
+      <li><h3>Атмосфера</h3><p>Пишут, что это «мужской клуб» со своим характером.</p></li>
+      <li><h3>Детям не скучно</h3><p>Пока стригут родителя, ребёнок играет в приставку или шахматы.</p></li>
+      <li><h3>Во дворе есть парковка</h3><p>Один из гостей пишет, что место обычно находится.</p></li>
+    </ul>
+  </section>
+
+  <section class="s-section s-reveal">
+    <header class="s-section__head s-section__head--reviews"><h2>Отзывы с Яндекс.Карт</h2><p class="s-reviews__rating"><span class="s-reviews__num">5,0</span><span class="s-reviews__stars" style="--r: 5" aria-label="рейтинг 5,0 из 5"></span><span class="s-reviews__count">91 отзыв</span><a class="s-reviews__all" href="https://yandex.ru/maps/org/daddy_barbershop/6392712787/" target="_blank" rel="noopener">Читать все отзывы на Яндекс.Картах</a></p></header>
+    <ul class="s-reviews">
+      <li><blockquote>«Последние 5 лет стригся только здесь даже при учете проживания последних в СПб (старался зайти при любом визите в Калининград).»</blockquote><p class="s-reviews__who">Артём Кравченко · 1 сентября 2026</p></li>
+      <li><blockquote>«Отличные мастера. Приятное обслуживание. Вкусный кофе в зоне ожидания.
+Сын остался очень доволен стрижкой и общением с барбером.
+Рекомендую.»</blockquote><p class="s-reviews__who">Оксана Селиванова · 6 октября 2026</p></li>
+      <li><blockquote>«Это не какая-то сетевая компания, а место где люди работают с душой.»</blockquote><p class="s-reviews__who">Никита Демин · 30 марта 2026</p></li>
+    </ul>
+    <p class="s-note">Отзывы с карточки на Яндекс.Картах, без правок.</p>
+  </section>
+
+  <section class="s-section s-reveal">
+    <header class="s-section__head"><h2>Частые вопросы</h2></header>
+    <div class="s-faq"><details><summary>Стрижёте детей?</summary><p>Да. Детская стрижка до 12 лет стоит 1800 ₽.</p></details><details><summary>Можно закрасить седину?</summary><p>Есть тонировка седины головы и бороды за 1800 ₽. Колориста лучше уточнить при записи.</p></details><details><summary>Где припарковаться?</summary><p>Гости пишут, что парковка есть во дворе.</p></details><details><summary>Где вы находитесь?</summary><p>Калининград, улица Генерал-лейтенанта Озерова, 1. Работаем ежедневно с 10:00 до 20:00.</p></details></div>
+  </section>
+
+  <section class="s-section s-final s-reveal" id="contacts">
+    <header class="s-section__head"><h2>Запишитесь к своему барберу</h2></header>
+    <div class="s-contacts">
+      <dl>
+        <div><dt>Адрес</dt><dd>ул. Генерал-лейтенанта Озерова, 1, Калининград</dd></div>
+        <div><dt>Часы</dt><dd>Ежедневно 10:00–20:00</dd></div>
+        <div><dt>Телефон</dt><dd><a href="tel:+74012401035">+7 (4012) 40-10-35</a></dd></div>
+      </dl>
+      <div class="s-contacts__actions">
+        <a class="s-btn" href="#widget">Записаться</a>
+        <a class="s-btn s-btn--ghost" data-s-msg="whatsapp" href="#">WhatsApp</a>
+        <a class="s-btn s-btn--ghost" data-s-msg="telegram" href="#">Telegram</a>
+      </div>
+      <p class="consent-note">Нажимая кнопку записи и отправляя сообщение, вы соглашаетесь с <a href="policy.html">политикой обработки данных</a>.</p>
+    </div>
+  </section>
+</main>
+<footer class="s-foot"><p>Daddy Barbershop · Калининград</p><p>Daddy Barbershop – стрижки и борода. Калининград, ул. Генерал-лейтенанта Озерова, 1</p><p><a href="policy.html">Политика обработки персональных данных</a></p></footer>
+<nav class="s-dock" aria-label="Быстрая связь"><a class="s-btn" href="#widget">Записаться</a><a class="s-btn s-btn--ghost" href="tel:+74012401035">Позвонить</a></nav>
+<div class="cookie" id="cookie" role="region" aria-label="Уведомление о cookie" hidden>
+  <p>Сайт использует файлы cookie, чтобы работать удобнее. Продолжая, вы соглашаетесь с этим. Подробнее в <a href="policy.html">политике</a>.</p>
+  <button type="button" data-cookie-ok>Понятно</button>
+</div>
+<script src="style.js" defer></script>
+<script>
+  // Уведомление о cookie: показываем, пока человек не нажал «Понятно».
+  (function () {
+    var box = document.getElementById("cookie"), key = "cookie-ok";
+    try { if (localStorage.getItem(key)) return; } catch (e) {}
+    box.hidden = false;
+    box.querySelector("[data-cookie-ok]").addEventListener("click", function () {
+      box.hidden = true; try { localStorage.setItem(key, "1"); } catch (e) {}
+    });
+  })();
+</script>
+</body>
+</html>
